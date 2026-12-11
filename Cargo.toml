@@ -1,0 +1,10 @@
+[package]
+name = "weird-algorithm"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+[[bench]]
+name = "weird_algorithm_bench"
+harness = false
+
